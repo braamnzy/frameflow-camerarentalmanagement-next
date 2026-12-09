@@ -13,3 +13,4 @@ Sistem Informasi Manajemen Transaksi, Penyewaan dan Penjualan Peralatan Produksi
     cp .env.example .env.local
     npm install
     npm run dev
+    -
