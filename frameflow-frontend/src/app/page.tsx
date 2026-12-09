@@ -27,7 +27,7 @@ export default function HomePage() {
             Media Production Gear Rental &amp; Sales
           </span>
           <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-6xl">
-            frameflow
+            FrameFlow
           </h1>
           <p className="mt-2 text-lg text-cyan-100 italic">
             &ldquo;Structuring the Flow, Frame by Frame&rdquo;

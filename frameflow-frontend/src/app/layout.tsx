@@ -6,7 +6,7 @@ import { CartProvider } from "@/context/CartContext";
 import { Navbar } from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title: "frameflow — Structuring the Flow, Frame by Frame",
+  title: "Frameflow — Structuring the Flow, Frame by Frame",
   description:
     "Sistem Informasi Manajemen Transaksi, Penyewaan dan Penjualan Peralatan Produksi Media Berbasis Web.",
 };

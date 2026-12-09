@@ -27,7 +27,7 @@ export function Navbar() {
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center gap-2 text-brand-900">
             <Aperture className="h-7 w-7 text-brand-700" />
-            <span className="text-xl font-extrabold tracking-tight">frameflow</span>
+            <span className="text-xl font-extrabold tracking-tight">FrameFlow</span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600">

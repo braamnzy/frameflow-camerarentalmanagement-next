@@ -54,7 +54,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         <div className="flex h-16 items-center gap-2.5 border-b border-white/10 px-6">
           <Aperture className="h-6 w-6 text-cyan-300" />
           <div>
-            <span className="font-extrabold tracking-tight">frameflow</span>
+            <span className="font-extrabold tracking-tight">FrameFlow</span>
             <span className="ml-1.5 rounded bg-cyan-500/20 px-1.5 py-0.5 text-[10px] font-bold text-cyan-200">
               ADMIN
             </span>
