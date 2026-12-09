@@ -1,0 +1,13 @@
+frameflow-backend/bin/
+frameflow-backend/uploads/ktp/*
+!frameflow-backend/uploads/ktp/.gitkeep
+*.exe
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db

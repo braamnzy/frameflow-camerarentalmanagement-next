@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--brand-900: #0f3d4c;
+	--brand-800: #134e5e;
+	--brand-700: #0e7490;
+}
