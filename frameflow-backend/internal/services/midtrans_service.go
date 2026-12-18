@@ -104,13 +104,19 @@ func (m *MidtransService) CreateSnapTransaction(order *models.Order, user *model
 }
 
 func (m *MidtransService) VerifyWebhookSignature(orderID, statusCode, grossAmount, signatureKey string) bool {
-	if m.cfg.MidtransServerKey == "" {
+	serverKey := strings.TrimSpace(m.cfg.MidtransServerKey)
+	if serverKey == "" {
 		return false
 	}
-	raw := orderID + statusCode + grossAmount + m.cfg.MidtransServerKey
+	raw := strings.TrimSpace(orderID) + strings.TrimSpace(statusCode) + strings.TrimSpace(grossAmount) + serverKey
 	hash := sha512.Sum512([]byte(raw))
 	expected := hex.EncodeToString(hash[:])
-	return strings.EqualFold(expected, signatureKey)
+
+	if !strings.EqualFold(expected, strings.TrimSpace(signatureKey)) {
+		fmt.Printf("[DEBUG MIDTRANS] raw=%q | recvSig=%s | expSig=%s\n", raw, signatureKey, expected)
+		return false
+	}
+	return true
 }
 
 func (m *MidtransService) GetTransactionStatus(orderCode string) (*MidtransStatusResponse, error) {
